@@ -22,7 +22,7 @@ GIT IS A VERSION CONTROL SYSTEM.
 
 
 
-with git we can revert back.
+git1
 
 
 
