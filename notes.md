@@ -18,5 +18,11 @@ In my own words, DevOps is about combining people, processes, and tools to make 
 
 
 
-GIT IS A VERSION CONTROL SYSTEM
+GIT IS A VERSION CONTROL SYSTEM.
+
+
+
+with git we can revert back.
+
+
 
