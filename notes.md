@@ -16,3 +16,7 @@ The main goal of DevOps is to deliver software faster, more reliably, and with f
 
 In my own words, DevOps is about combining people, processes, and tools to make software development and operations work together efficiently. It focuses on collaboration, automation, and continuous improvement to deliver high-quality software quickly.
 
+
+
+GIT IS A VERSION CONTROL SYSTEM
+
